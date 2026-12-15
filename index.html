@@ -11,7 +11,7 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Mohammad Zakaria Haider: Verifiable Agentic AI for CPS Security">
-  <meta property="og:description" content="Ph.D. researcher at FIU building AI agents whose actions on cyber-physical systems are formally verified before they execute.">
+  <meta property="og:description" content="Ph.D. researcher at FIU developing verifiable agentic AI for cyber-physical system security: adaptive AI defenders whose actions are formally proven safe.">
   <meta property="og:url" content="https://zakariahaider14.github.io/">
   <meta property="og:image" content="https://zakariahaider14.github.io/assets/img/profile.jpg">
   <meta name="twitter:card" content="summary">
@@ -74,9 +74,10 @@
           <p class="eyebrow">Ph.D. Researcher · Florida International University</p>
           <h1>Mohammad Zakaria Haider</h1>
           <p class="hero__lead">
-            I build <strong>AI agents that defend cyber-physical systems</strong>, and I give their actions
-            <strong>formal guarantees</strong>. An agent's proposal reaches a power grid or an EV-charging
-            network only after a verifier proves it safe.
+            My research develops <strong>verifiable agentic AI</strong> for the security of
+            <strong>cyber-physical systems</strong>. I combine AI agents that adapt to attacks with
+            <strong>formal verification</strong>, so that their defensive actions on power grids and
+            EV-charging networks are proven safe before they execute.
           </p>
           <div class="hero__cta">
             <a class="btn" href="#research">Research agenda</a>
@@ -117,19 +118,26 @@
         <h2>Verifiable agentic AI for cyber-physical system security</h2>
         <div class="vision">
           <div class="vision__text">
+            <h3 class="vision__label">Motivation</h3>
             <p>
-              LLM agents and reinforcement-learning policies are good at planning defenses.
-              Their outputs can still be wrong, and a wrong command sent to a power grid or an
-              EV-charging network can trip lines or destabilize frequency. My research pairs these
-              agents with formal methods. The agent proposes an action, and a verifier
-              (SMT solving, signal temporal logic monitoring, or a Lyapunov / SOS safety certificate)
-              must prove the action safe before it executes. When the proof fails, the counterexample
-              goes back to the agent so it can revise the plan.
+              Power grids, EV-charging networks, and other critical infrastructure are increasingly
+              operated and defended by learning-enabled systems. LLM planners and reinforcement-learning
+              policies respond to new attacks faster than fixed, rule-based defenses. They give no
+              guarantees, however. In a cyber-physical system, one unsafe command can trip a line,
+              overload a feeder, or destabilize grid frequency.
             </p>
+            <blockquote class="objective">
+              <span class="objective__label">Research objective</span>
+              Make AI-driven defense of cyber-physical systems <strong>adaptive</strong>,
+              <strong>accountable</strong>, and <strong>provably safe</strong>.
+            </blockquote>
+            <h3 class="vision__label">Approach</h3>
             <p>
-              My other work supplies the threat models that these guarantees must hold against. I build
-              physics-aware attacks on grid control, EV-charging coordination, and federated learning, and
-              I design moving-target and unlearning-based defenses against them.
+              I place a formal verifier between the AI agent and the physical system. The agent proposes
+              a defensive action. A verifier then checks it against the system's physical safety
+              specifications, using SMT solving, signal temporal logic, or Lyapunov and sum-of-squares
+              certificates. The action executes only if the proof succeeds. If the proof fails, the
+              resulting counterexample goes back to the agent, which revises its plan.
             </p>
           </div>
 
@@ -162,23 +170,24 @@
           </figure>
         </div>
 
+        <h3 class="thrusts__title">Research questions</h3>
         <div class="thrusts">
           <article class="thrust">
-            <span class="thrust__num">01</span>
-            <h3>Verifiable agentic defense</h3>
-            <p>LLM and RL agents that plan grid and EVCS defenses under assume-guarantee contracts, STL runtime monitors, and certified topology transitions.</p>
+            <span class="thrust__num">RQ1 · Verifiable agentic defense</span>
+            <h3>How can AI agents defend a CPS when every action they take must be certified safe?</h3>
+            <p>LLM and RL agents plan grid and EV-charging defenses under assume-guarantee contracts, runtime STL monitors, and certified topology transitions.</p>
             <ul class="tags"><li>LangGraph agents</li><li>Z3 / dReal</li><li>STL</li><li>SOS / SDP</li></ul>
           </article>
           <article class="thrust">
-            <span class="thrust__num">02</span>
-            <h3>Physics-aware attack analytics</h3>
-            <p>Stealthy, control-aware attacks on load-frequency control, wide-area damping, EV charging, and AI data centers. The goal is to find the vulnerabilities before an adversary does.</p>
+            <span class="thrust__num">RQ2 · Physics-aware attack analytics</span>
+            <h3>Which attacks must these guarantees withstand?</h3>
+            <p>I design stealthy, control-aware attacks on load-frequency control, wide-area damping, EV-charging coordination, and grid-flexible AI data centers. These attacks define the threat models that the verified defenses must hold against.</p>
             <ul class="tags"><li>Deep RL attackers</li><li>PINNs</li><li>FDI / MiTM</li><li>OpenDSS co-sim</li></ul>
           </article>
           <article class="thrust">
-            <span class="thrust__num">03</span>
-            <h3>Moving-target &amp; trustworthy learning</h3>
-            <p>Proactive agility through topology switching and adaptive MTD. Machine unlearning for federated controllers. Adversarially robust intrusion detection.</p>
+            <span class="thrust__num">RQ3 · Moving-target &amp; trustworthy learning</span>
+            <h3>How can defenses stay trustworthy as the system and its models change?</h3>
+            <p>Proactive moving-target defense through topology switching, physics-aware machine unlearning for federated controllers, and adversarially robust intrusion detection.</p>
             <ul class="tags"><li>Moving target defense</li><li>Federated unlearning</li><li>Robust IDS</li></ul>
           </article>
         </div>
