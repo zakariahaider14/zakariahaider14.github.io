@@ -56,6 +56,7 @@
       </button>
       <nav id="nav-links" class="nav__links" aria-label="Primary">
         <a href="#research">Research</a>
+        <a href="#impact">Impact</a>
         <a href="#projects">Projects</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
@@ -104,6 +105,7 @@
           <dl class="facts">
             <div><dt>Lab</dt><dd>Analytics for Cyber Defense (ACyD) Lab, FIU</dd></div>
             <div><dt>Advisor</dt><dd>Dr. Mohammad Ashiqur Rahman</dd></div>
+            <div><dt>Focus</dt><dd>Grid resilience, DER &amp; EV-grid security</dd></div>
             <div><dt>Funding</dt><dd>U.S. DOE: ArtIT and CAIPS</dd></div>
             <div><dt>Expected</dt><dd>Ph.D. in ECE, 2028</dd></div>
           </dl>
@@ -190,6 +192,44 @@
             <p>Proactive moving-target defense through topology switching, physics-aware machine unlearning for federated controllers, and adversarially robust intrusion detection.</p>
             <ul class="tags"><li>Moving target defense</li><li>Federated unlearning</li><li>Robust IDS</li></ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ENERGY-SECTOR IMPACT ============ -->
+    <section class="section" id="impact">
+      <div class="wrap">
+        <p class="eyebrow">Impact on the energy sector</p>
+        <h2>Securing the energy transition</h2>
+        <p class="section__lead">
+          As the grid decarbonizes, decentralizes, and automates, it gains new attack surfaces:
+          inverter-based DERs, millions of EV chargers, and AI systems in the operations loop.
+          My work addresses three priorities shared by the U.S. Department of Energy and its
+          national laboratories.
+        </p>
+
+        <div class="impact">
+          <article class="impact__card">
+            <h3>Grid resilience &amp; reliability</h3>
+            <p>I keep critical control loops stable under cyberattack, including load-frequency and automatic generation control, wide-area damping, and voltage regulation. I also make the grid a moving target through certified topology switching.</p>
+            <p class="impact__ev"><span>Evidence</span>MISGUIDE (IEEE TDSC) · Resilient WADC (IEEE CDC) · AGC moving-target defense and topology switching (IEEE PES GM) · SafeShift</p>
+          </article>
+          <article class="impact__card">
+            <h3>Secure DER &amp; EV-grid integration</h3>
+            <p>I study attacks and defenses for distributed energy resources and EV charging, where the coupled transportation, charging, and distribution networks can cascade failures into one another. At the national lab, I worked on RL-based DER control and model-extraction risks in large-scale distribution control.</p>
+            <p class="impact__ev"><span>Evidence</span>PHANTOM (ACM ASIACCS) · EVCS attack analytics (IEEE COMPSAC) · WARRANT · SPEAR · NLR internship</p>
+          </article>
+          <article class="impact__card">
+            <h3>Trustworthy AI for energy infrastructure</h3>
+            <p>AI agents can assist grid operations only if their actions carry safety guarantees. I build agents whose decisions are formally verified, examine AI data centers as grid-flexible loads and the new attack surface they open, and remove poisoned updates from federated grid controllers.</p>
+            <p class="impact__ev"><span>Evidence</span>WARRANT · SafeShift · AI data center EoS-suppression attacks · Physics-aware unlearning (ICMLA)</p>
+          </article>
+        </div>
+
+        <div class="funding">
+          <span class="funding__label">Supported by the U.S. Department of Energy</span>
+          <p><strong>ArtIT</strong>: Artificial Intelligence-Enabled Tools for Cyber Hardening of Power Grids</p>
+          <p><strong>CAIPS</strong>: Center for Agile and Intelligent Power Systems, covering cybersecurity research, development, and workforce training</p>
         </div>
       </div>
     </section>
@@ -300,11 +340,33 @@
               <p class="timeline__org">National Laboratory of the Rockies (formerly NREL), Colorado</p>
               <p>DER control with reinforcement learning in Python and OpenDSS, distribution-system state estimation and optimal power flow, and transfer-learning-based model-extraction attacks on large-scale grid control.</p>
             </li>
+          </ol>
+
+          <div class="deploy">
+            <p class="deploy__label">From research to deployment</p>
+            <p>Before my Ph.D., I spent seven years building and running production systems at Grameenphone (Telenor Group), Bangladesh's largest mobile operator. That work taught me what operators require of a security tool: uptime, vendor integration, and a full product lifecycle. I design my CPS defenses to meet those constraints.</p>
+          </div>
+
+          <ol class="timeline">
             <li>
-              <span class="timeline__date">2016 – 2023</span>
-              <h3>Product Manager &amp; System Engineer</h3>
+              <span class="timeline__date">2019 – 2023</span>
+              <h3>Product Manager, IoT &amp; Internet Business</h3>
               <p class="timeline__org">Grameenphone (Telenor Group), Dhaka</p>
-              <p>Launched Grameenphone Cloud Store, the first SaaS marketplace in Telenor Emerging Asia. Managed IoT and data product portfolios and campaigns behind more than BDT 135 Mn in daily data revenue. Earlier, ran 24/7 enterprise IT operations and built automated monitoring tools.</p>
+              <ul class="timeline__list">
+                <li>Took cloud and IoT products from concept to market. Launched and led <strong>Grameenphone Cloud Store</strong>, the first SaaS marketplace in Telenor Emerging Asia, and was a core team member for the 2019 launch of <strong>Smart IoT Solutions</strong>.</li>
+                <li>Owned an ICT product portfolio of about <strong>BDT 135 Mn</strong> (2019) with <strong>15% YoY growth</strong>. Later supervised the data offers and campaigns behind more than BDT 135 Mn in daily data revenue (2021–22).</li>
+                <li>Managed the full product lifecycle across network, operations, and customer-experience teams, including monitoring network utilization and capacity.</li>
+              </ul>
+            </li>
+            <li>
+              <span class="timeline__date">2016 – 2018</span>
+              <h3>System Engineer, IT Operations</h3>
+              <p class="timeline__org">Grameenphone (Telenor Group), Dhaka</p>
+              <ul class="timeline__list">
+                <li>Handled 24/7 incident response for enterprise IT services.</li>
+                <li>Built tools that automated situation monitoring.</li>
+                <li>Coordinated between technology stakeholders and enterprise application vendors.</li>
+              </ul>
             </li>
           </ol>
         </div>
